@@ -746,7 +746,7 @@ main.is-visible{ opacity:1; transition:opacity 1.2s var(--ease-soft); }
 @media (min-width:1000px){ .photo-wall{ columns:3; } }
 
 /* ============================================================
-   OUR MOMENTS — photo shown light and soft, not bright
+   OUR MOMENTS — photo in its full, natural colours
    ============================================================ */
 .moments-card{
   position:relative; margin:8px auto 0;
@@ -760,19 +760,10 @@ main.is-visible{ opacity:1; transition:opacity 1.2s var(--ease-soft); }
 .moments-photo{ position:relative; overflow:hidden; border-radius:4px; cursor:pointer; aspect-ratio:9/16; background:#EFE4D2; }
 .moments-photo img{
   width:100%; height:100%; object-fit:cover;
-  opacity:.78;
-  filter:saturate(.7) sepia(.18) contrast(.9) brightness(1.04);
-  transition:opacity .6s var(--ease-soft), filter .6s var(--ease-soft);
-}
-.moments-photo::after{
-  /* ivory wash that keeps the photo gentle and lets it melt into the page */
-  content:''; position:absolute; inset:0; pointer-events:none;
-  background:
-    linear-gradient(180deg, rgba(245,232,213,.28), rgba(245,232,213,0) 30%, rgba(245,232,213,0) 70%, rgba(245,232,213,.35)),
-    radial-gradient(ellipse at center, transparent 55%, rgba(245,232,213,.45) 100%);
+  transition:transform .6s var(--ease-soft);
 }
 @media (hover:hover) and (pointer:fine){
-  .moments-photo:hover img{ opacity:.9; filter:saturate(.8) sepia(.12) contrast(.94) brightness(1.03); }
+  .moments-photo:hover img{ transform:scale(1.02); }
 }
 @media (min-width:900px){ .moments-card{ width:380px; } }
 
