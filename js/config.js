@@ -79,7 +79,7 @@ window.WEDDING_CONFIG = {
     /* Paste the NEW couple's Google Apps Script Web App URL here (ends in /exec).
        Leave empty ('') and the form is shown as "not open yet"
        and will NOT pretend to accept responses. See README.md. */
-    endpoint: '',
+    endpoint: 'https://script.google.com/macros/s/AKfycbwgrNlGwQvnJVF93zuQjzL9EFYbCy8Fotz1z4A3OepvaYcfb0x1FV0kCxWVbED5lNBnXQ/exec',
     maxGuests: 10
   },
 
