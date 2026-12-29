@@ -1,5 +1,5 @@
 /**
- * RSVP backend for the Indukishna & Nithin wedding website.
+ * RSVP backend for the Indukrishna & Nithin wedding website.
  *
  * Setup (about 5 minutes) — full steps in README.md:
  *  1. Create a Google Sheet.

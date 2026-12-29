@@ -1,4 +1,4 @@
-# Indukishna & Nithin — Wedding Invitation
+# Indukrishna & Nithin — Wedding Invitation
 
 Static site (HTML + CSS + JavaScript + GSAP). No build step.
 
@@ -7,7 +7,7 @@ Al Saj Convention Centre, Nemom, Karakkamandapam, Thiruvananthapuram
 
 ## Preview on your computer
 
-    cd indukishna-nithin
+    cd indukrishna-nithin
     python3 -m http.server 8000
     # open http://localhost:8000
 
@@ -15,9 +15,9 @@ Al Saj Convention Centre, Nemom, Karakkamandapam, Thiruvananthapuram
 
 Import the folder as a new project (Framework preset: Other, no build command), or run `npx vercel --prod` inside it.
 
-The share-preview tags assume `https://indukishna-nithin.vercel.app/`. If your address differs, replace it everywhere:
+The share-preview tags assume `https://indukrishna-nithin.vercel.app/`. If your address differs, replace it everywhere:
 
-    grep -rl "indukishna-nithin.vercel.app" . | xargs sed -i 's#indukishna-nithin.vercel.app#YOUR-DOMAIN#g'
+    grep -rl "indukrishna-nithin.vercel.app" . | xargs sed -i 's#indukrishna-nithin.vercel.app#YOUR-DOMAIN#g'
 
 (On macOS use `sed -i ''`.)
 

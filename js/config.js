@@ -13,12 +13,12 @@
    ============================================================ */
 window.WEDDING_CONFIG = {
 
-  siteUrl: 'https://indukishna-nithin.vercel.app/',
+  siteUrl: 'https://indukrishna-nithin.vercel.app/',
 
   couple: {
     /* name     → used everywhere on the site
        fullName → used only in the Our Families section */
-    bride: { name: 'Indukishna', fullName: 'Indukishna I. S.' },
+    bride: { name: 'Indukrishna', fullName: 'Indukrishna I. S.' },
     groom: { name: 'Nithin', fullName: 'Nithin T. N.' }
   },
 
